@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Portal</title>
+<style>
+body { font-family: Arial; margin: 0; }
+nav { background: rgb(104, 26, 26); padding: 10px; }
+nav a { color: white; margin-right: 15px; text-decoration: none; }
+section { padding: 20px; }
+button { background: rgb(207, 96, 96); color: white; padding: 8px 15px; border: none; }
+#message { color: green; font-weight: bold; }
+</style>
+</head>
+<body>
+<nav>
+    <a href="#home">Home</a>
+    <a href="#courses">Courses</a>
+    <a href="#feedback">Feedback</a>
+</nav>
+<section id="home">
+    <h1>Welcome to Student Portal</h1>
+    <p>Check your courses and send feedback here.</p>
+    <button onclick="alert('Welcome!')">Get Started</button>
+</section>
+<section id="courses">
+    <h2>Courses</h2>
+    <ul>
+        <li>IWT</li>
+        <li>Maths</li>
+        <li>Physics</li>
+    </ul>
+</section>
+<section id="feedback">
+    <h2>Feedback</h2>
+    <input type="text" id="text" placeholder="Write feedback">
+    <button onclick="send()">Send</button>
+    <p id="message"></p>
+</section>
+<script>
+function send() {
+    var text = document.getElementById("text").value;
+    if (text == "") {
+        document.getElementById("message").innerHTML = "Please write something";
+    } else {
+        document.getElementById("message").innerHTML = "Thank you for your feedback";
+    }
+}
+</script>
+</body>
+</html>

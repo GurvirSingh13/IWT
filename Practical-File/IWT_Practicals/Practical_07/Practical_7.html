@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Registration with Validation</title>
+</head>
+<body>
+<h1>Registration Form</h1>
+<form>
+    Name: <input type="text" name="name" required minlength="3" maxlength="20"><br><br>
+    Email: <input type="email" name="email" required><br><br>
+    Password: <input type="password" name="password" required minlength="6"><br><br>
+    Phone: <input type="text" name="phone" pattern="[0-9]{10}" title="Enter 10 digit number" required><br><br>
+    Age: <input type="number" name="age" min="17" max="30" required><br><br>
+    Date of Birth: <input type="date" name="dob" required><br><br>
+    Website: <input type="url" name="site"><br><br>
+    Gender:
+    <input type="radio" name="gender" value="male" required> Male
+    <input type="radio" name="gender" value="female"> Female<br><br>
+    <input type="checkbox" required> I agree to the rules<br><br>
+    <input type="submit" value="Register">
+</form>
+</body>
+</html>

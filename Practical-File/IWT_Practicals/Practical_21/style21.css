@@ -1,0 +1,7 @@
+body { font-family: Arial; margin: 0; text-align: center; }
+header { background: darkred; color: white; padding: 15px; }
+nav { background: lightgray; padding: 10px; }
+nav a { margin: 0 10px; }
+section { padding: 15px; }
+.gallery { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.gallery img { width: 250px; height: 170px; object-fit: cover; }

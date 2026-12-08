@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chitkara University</title>
+ 
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightblue;
+            text-align: center;
+        }
+ 
+        h1 {
+            color: darkblue;
+            animation: slide 2s;
+        }
+ 
+        .card {
+            background-color: white;
+            width: 300px;
+            margin: 30px auto;
+            padding: 20px;
+            border-radius: 10px;
+            transition: transform 0.5s;
+        }
+ 
+        .card:hover {
+            transform: scale(1.1);
+        }
+ 
+        img {
+            width: 200px;
+            transition: transform 0.5s;
+        }
+ 
+        img:hover {
+            transform: rotate(5deg);
+        }
+ 
+        button {
+            padding: 10px 20px;
+            background-color: darkblue;
+            color: white;
+            border: none;
+            transition: background-color 0.5s, transform 0.5s;
+        }
+ 
+        button:hover {
+            background-color: green;
+            transform: translateY(-5px);
+        }
+ 
+        @keyframes slide {
+            from {
+                transform: translateX(-100px);
+                opacity: 0;
+            }
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+    </style>
+</head>
+ 
+<body>
+ 
+    <h1>Welcome to Chitkara University</h1>
+ 
+    <div class="card">
+        <img src="https://www.chitkara.edu.in/wp-content/uploads/2024/11/Bienvenue-2024-banner.jpg"
+             alt="College Event">
+ 
+        <h2>Student Life</h2>
+ 
+        <p>Learn new skills, explore opportunities
+        and enjoy college life.</p>
+ 
+        <button>Explore More</button>
+    </div>
+ 
+</body>
+</html>
